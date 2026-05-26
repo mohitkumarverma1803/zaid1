@@ -1,31 +1,3 @@
-// import Navbar from './components/Navbar';
-// import Hero from './components/Hero';
-// import About from './components/About';
-// import Skills from './components/Skills';
-// import Experience from './components/Experience';
-// import Projects from './components/Projects';
-// import Education from './components/Education';
-// import Contact from './components/Contact';
-
-// function App() {
-//   return (
-//     <div className="bg-black text-white">
-//       <Navbar />
-//       <main>
-//         <Hero />
-//         <About />
-//         <Skills />
-//         <Experience />
-//         <Projects />
-//         <Education />
-//         <Contact />
-//       </main>
-//     </div>
-//   );
-// }
-
-// export default App;
-
 import { motion, useScroll, useTransform } from "framer-motion";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
@@ -121,7 +93,7 @@ function App() {
 
   {/* Right Section - Resume Button */}
   <a
-    href="https://drive.google.com/file/d/1d76wYPVNpdzJxir172LeNQJ6DXILhqHu/view?usp=drivesdk"
+    href="https://drive.google.com/file/d/1hGfwSqgIGr_Q7KgCO0J5_h6Mti680NRh/view?usp=drivesdk"
     target="_blank"
     rel="noopener noreferrer"
     className="
